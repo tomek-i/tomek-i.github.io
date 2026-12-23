@@ -3,7 +3,7 @@
 4:I[65019,["/_next/static/chunks/5c4e1328872cf425.js","/_next/static/chunks/61724950720311f4.js"],"MetadataBoundary"]
 5:"$Sreact.suspense"
 24:I[26764,["/_next/static/chunks/5c4e1328872cf425.js","/_next/static/chunks/61724950720311f4.js"],"IconMark"]
-0:{"buildId":"MwtGchMNW9l52L1t7gt0u","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"X0ukfmTHaKTc15t6aJYdZ","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"loading":null,"isPartial":false}
 3:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 7:Tb68,## Overview
 
@@ -53,7 +53,7 @@ c:["$","meta","9",{"name":"ai-content-declaration","content":"human-authored"}]
 d:["$","meta","10",{"name":"ai-training-policy","content":"allowed-with-attribution"}]
 e:["$","meta","11",{"name":"content-authenticity","content":"verified"}]
 f:["$","meta","12",{"name":"citation-policy","content":"attribution-required"}]
-10:["$","link","13",{"rel":"canonical","href":"https://tomek.au/experience/veritech"}]
+10:["$","link","13",{"rel":"canonical","href":"https://tomek.au/experience/veritech/"}]
 11:["$","meta","14",{"property":"og:title","content":"Website Manager & IT Consultant at Veritech | Thomas Iwainski - Senior Software Engineer"}]
 22:Tb68,## Overview
 
@@ -95,7 +95,7 @@ This role provided valuable experience in:
 - Advanced server administration and network engineering practices
 - Proactive security monitoring and vulnerability prevention methodologies
 - Client relationship management and custom solution development in IT environments12:["$","meta","15",{"property":"og:description","content":"$22"}]
-13:["$","meta","16",{"property":"og:url","content":"https://tomek.au/experience/veritech"}]
+13:["$","meta","16",{"property":"og:url","content":"https://tomek.au/experience/veritech/"}]
 14:["$","meta","17",{"property":"og:site_name","content":"Thomas Iwainski - Senior Software Engineer"}]
 15:["$","meta","18",{"property":"og:locale","content":"en_US"}]
 16:["$","meta","19",{"property":"og:image","content":"https://tomek.au/images/og-default.jpg"}]

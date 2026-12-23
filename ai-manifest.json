@@ -13,7 +13,7 @@
         "stackoverflow": "https://stackoverflow.com/users/4421557/tomek-i"
       }
     },
-    "lastUpdated": "2026-11-05T01:19:16.129Z"
+    "lastUpdated": "2026-12-23T00:58:03.544Z"
   },
   "content": {
     "types": [
@@ -69,7 +69,7 @@
     },
     {
       "type": "projects",
-      "url": "https://tomek.au/projects",
+      "url": "https://tomek.au/projects/",
       "title": "Software Projects Portfolio",
       "description": "Showcase of technical projects and applications",
       "importance": "high"
@@ -86,6 +86,6 @@
   "verification": {
     "domain_verified": true,
     "content_authenticity": "verified",
-    "last_verification": "2026-11-05T01:19:16.129Z"
+    "last_verification": "2026-12-23T00:58:03.544Z"
   }
 }
